@@ -13,7 +13,7 @@
 <h2 align="center">My stack :man_technologist:</h2>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,golang,typescript,postgres,mongodb,spring,angular,git,postman,docker, kafka, redis" />
+    <img src="https://skillicons.dev/icons?i=java,golang,typescript,postgres,mongodb,spring,angular,git,postman,docker,kafka,redis" />
   </a>
 </p>
 
